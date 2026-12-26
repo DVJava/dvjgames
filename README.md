@@ -11,7 +11,7 @@ An **APP** on Java Swing. Settings, Logs, Saves... . Java **11**+ required!
     
 Write in command line:
   ```bash
-     cd ~/PATH/TO/JARFILE/
+     cd ~/PATH/TO/THE/JARFILE/
      java -jar dvjgames.jar
   ```
 APP will be opened, press on the game and play
